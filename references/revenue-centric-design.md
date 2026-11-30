@@ -18,6 +18,14 @@
 **Voice.** "Rams taught me form and function. Amber Case taught me attention and context. Neither taught me to think about revenue."
 **Source.** [@richardrx · 2026-05-05](https://x.com/richardrx/status/2051672248348479691)
 
+## Build the portfolio around business consequences, not process theater
+**Principle.** Design portfolios are usually made to impress other designers — best interface angles, double diamond, post-its, wireframes — while whoever pays wants to know what the work changed in the business. AI has removed much of that craft theater; the outcome is what's left to sell.
+**Apply when.** Presenting design work to clients, founders or hiring managers — or deciding what a case study should document.
+**The move.** Document less of the work and more of its consequences: the starting problem in business terms, what changed, and the metric that moved — ideally told by the client. Richard's example: a salon-and-barbershop SaaS whose churn outran the sales team's ability to replace customers; the redesign focused on onboarding and guided use where every screen made the next action clear, for users likely too embarrassed to keep messaging support.
+**Evidence.** Per Richard, churn fell from 38% to 7.9% and revenue more than doubled in about six months.
+**Voice.** "Making a site sell more was what made a difference in the fridge at home."
+**Source.** [@richardrx · 2026-11-29](https://x.com/richardrx/status/2127167628317987154)
+
 ## Design's leverage isn't constant — it changes with the product stage
 **Principle.** Design's payoff is near-zero at MVP and grows to decisive at scale; when a product is dying, design is the *last* place to look for the culprit. Knowing your stage tells you whether design moves the cash or is just vanity.
 **Apply when.** Deciding where design effort should go at your current stage.

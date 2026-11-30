@@ -2,6 +2,14 @@
 
 > Curated, distilled wisdom from @richardrx ("Richard — Design for startups"), translated from Portuguese. Each entry is a reusable principle linked to its source post.
 
+## A free plan pays off only when free use acquires and qualifies paying accounts
+**Principle.** Zoom didn't grow because it had a free plan but because free usage was itself the acquisition channel: anyone could join a meeting from a link without an account, so every working meeting showed the product to people at other companies in a real context — and sales then closed the accounts that usage surfaced. Without both mechanisms, a free plan is mostly support cost.
+**Apply when.** Deciding whether to launch or keep a free plan, especially in B2B.
+**The move.** Before offering free, answer three questions: (1) Does free use bring me new users? If not, how could it? (2) Can I spot commercial opportunities in that usage? If not, how do I automate that? (3) What does keeping these users cost me? — e.g., 400 support tickets a month at 6 minutes each is 40 hours spent on people who don't pay. A product only its own user ever sees (an internal dashboard) probably lacks Zoom's distribution mechanism. Pairs with "Whether freemium works is decided by the cost to serve a free user" (2026-06-30).
+**Evidence.** Zoom's 2019 S-1: revenue of US$60.8M (FY2017) → US$151.5M (FY2018) → US$330.5M (FY2019); 344 customers paying over US$100k a year made up ~30% of revenue, and more than half of them started with at least one free user.
+**Voice.** "The product entered the company before the salesperson, through free, but without the intention of closing in it."
+**Source.** [@richardrx · 2026-11-27](https://x.com/richardrx/status/2126380538554425422)
+
 ## Price the first purchase below the buyer's no-approval limit
 **Principle.** Many B2B checkouts stall on authority, not value: above the amount a person can put on a card without asking anyone, a buyer who has already decided leaves the checkout tab open for days waiting for a boss's reply. Richard borrows ProfitWell's "Amex effect" (Patrick Campbell's name for the price a buyer pays on a card without deliberating): for consumer and user-led B2B, don't charge above that point on the first purchase — once you're in, expanding is easy.
 **Apply when.** Card-based B2B checkout where the person who finds the tool isn't the one who owns the card, or checkout sessions expire and get paid days later.

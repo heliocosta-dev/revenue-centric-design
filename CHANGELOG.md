@@ -4,6 +4,31 @@ All notable changes to this skill are documented here. Dates are BRT (UTC−3).
 The **Coverage** line in each release records the date of the most recent source
 post included, so future updates know where to pick up.
 
+## [1.5.0] — 2026-11-30
+
+- **+4 principles** distilled after individually reviewing the 14 [@richardrx](https://x.com/richardrx)
+  original posts published from 23 Nov through 29 Nov 2026 that 1.4.0 had not decided (158 → 162;
+  166 → 170 cited posts). Builds on 1.4.0 (PR #7).
+- **Coverage** extended to **2025-11-03 → 2026-11-29**. The candidate window was reviewed through
+  **2026-11-30**; candidates were listed from the public timeline (api.fxtwitter.com) instead of
+  the X API.
+- Expanded Checkout & Forms (+1): ask for each signup field only when the product first uses it,
+  judged by activation rather than accounts created.
+- Expanded Metrics & Experimentation (+1): below ~10k visits a month, customer research before
+  A/B testing — extends "Don't bet your product on an underpowered A/B test" (2026-06-01).
+- Expanded Pricing & Monetization (+1): a free plan pays off only when free use acquires and
+  qualifies paying accounts (Zoom's S-1) — pairs with the 2026-06-30 freemium entry.
+- Expanded Revenue-Centric Design (+1): portfolios that document business consequences rather
+  than process.
+- Not re-checked against primary sources in this pass: Zoom's S-1 figures (as Richard cites them), the 18% account-creation abandonment figure,
+  the 90% TTV reduction and the 38% → 7.9% churn case are attributed to Richard.
+- Rejected as already covered: `2125621789946495223` (account-level activation, covered by the
+  2026-09-22 entry).
+- Rejected as weak, promotional, or out of scope: `2124842364518965704`, `2124952776333738336`,
+  `2124999350611005586`, `2125579185792159769`, `2125599264676176081`, `2125891926347931701`,
+  `2126098908463997258`, `2126447435048427757`, `2126788305702228240`. These 10 IDs are review
+  decisions, not uncited sources, and therefore are intentionally absent from `updater/posts.txt`.
+
 ## [1.4.0] — 2026-11-23
 
 - **+24 principles** distilled after individually reviewing 121

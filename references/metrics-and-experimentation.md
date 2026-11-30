@@ -2,6 +2,13 @@
 
 > Curated, distilled wisdom from @richardrx ("Richard — Design for startups"), translated from Portuguese. Each entry is a reusable principle linked to its source post.
 
+## Below ~10k visits a month, talk to customers instead of A/B testing
+**Principle.** For a small product, an A/B test is often "sophisticated procrastination": it splits scarce traffic and can't detect anything, while the questions that matter are answered faster by talking to people.
+**Apply when.** A founder (often technical) wants to split a low-traffic page between two versions instead of doing customer research.
+**The move.** Check the power math first: at a 3% conversion rate, detecting a 20% relative lift needs close to 28k unique visitors; under ~10k visits a month you can't prove anything (1,000 visits at 3% is ~30 expected conversions split across two arms). Go qualitative instead: (1) interview at least 25 paying customers; (2) interview at least 10 prospects who didn't buy — that's where you learn what the product is and isn't, and who never belonged on the page; (3) sell the product manually, 1:1 — objections and innocent-looking questions become arguments, page sections or features; (4) interview churned customers to separate who never saw value, who stopped seeing it, and who should never have bought. Extends "Don't bet your product on an underpowered A/B test" (2026-06-01) with the sample-size floor and the research to do first.
+**Voice.** "The biggest risk of A/B testing too early isn't wasting traffic, it's optimizing a product you still don't know who to sell to."
+**Source.** [@richardrx · 2026-11-26](https://x.com/richardrx/status/2125956931567182050)
+
 ## Benchmark against your own model and definition, not the blended median
 **Principle.** A blended benchmark sets impossible targets: medians mix sectors and kinds of conversion, so the team chases a number even the best of its own sector rarely hits — swaps a layout that worked, tests headlines without a hypothesis, and concludes "landing pages don't work for us." The same rate can be good, acceptable or bad depending on the model.
 **Apply when.** Someone asks "is our conversion good?" or sets a target from an industry-wide benchmark.

@@ -2,6 +2,14 @@
 
 > Curated, distilled wisdom from @richardrx ("Richard — Design for startups"), translated from Portuguese. Each entry is a reusable principle linked to its source post. The checkout is where ~70% of drops happen — it's the highest-leverage page most founders treat as an afterthought.
 
+## Ask for each signup field only when the product first uses it
+**Principle.** Many signups demand data the product doesn't use yet — company name, role, headcount — before the user has seen anything work. Every field should earn its place at the moment it is first used, and the signup itself should be judged by activation, not by accounts created.
+**Apply when.** Auditing a SaaS signup or lead form, or celebrating a jump in sign-ups that never reaches usage.
+**The move.** (1) Audit every field: where and when is it first used? Marketing-only data (role) moves to onboarding; data used for nothing is cut. (2) Build a 3-event funnel — signup page viewed → signup completed → first value event (1,000 → 300 → 120 means only 12% of people who showed intent felt the value; compare with your niche's benchmark). (3) Question whether the account is needed at that moment at all. (4) Try inverting the flow: let people use the product, then ask them to sign up to save what they did — the account now has visible value. (5) Measure the effect on activation, not signup conversion. Even data-dependent products (bank reconciliation) can show much of their value with sample data before asking to connect a real account. Complements "Friction kills conversion" (2026-08-12) and "Don't end signup at 'check your email'" (2026-10-16).
+**Evidence.** Richard cites that 18% of US shoppers who abandoned a purchase did so because the store required an account, and that deferring account creation until after purchase did better in usability tests; deferring KYC cut time-to-value by 90% at a payments platform he worked with.
+**Voice.** "People must enjoy losing money, there's no other explanation."
+**Source.** [@richardrx · 2026-11-24](https://x.com/richardrx/status/2125299640257905074)
+
 ## Mark both required and optional fields
 **Principle.** When only one kind of field is marked, people have to guess the other, guess wrong, hit a validation error — and the field turns red on the very screen where they were about to pay you.
 **Apply when.** A checkout or signup form marks only required fields with an asterisk, or only optional ones — especially Brazilian SaaS checkouts that pull invoice (nota fiscal) data into the form: CPF or CNPJ (personal or company tax ID), full address, phone, and a municipal registration number the customer may not know they have.
